@@ -185,6 +185,7 @@
 - [ROS](https://www.ros.org) - The Robot Operating System, the lingua franca of robotics.
 - [ROS 2 Documentation](https://docs.ros.org) - Current generation docs and tutorials.
 - [Gazebo](https://gazebosim.org) - Robot simulation environment.
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - Curated resources for robot learning, including simulators, datasets, benchmarks, and hardware.
 - [Stanford Emerging Technology Review 2026](https://setr.stanford.edu/sites/default/files/2026-02/SETR2026_web-260219.pdf) - Ten emerging-tech chapters including robotics, space, quantum, and semiconductors.
 - [Deloitte Tech Trends 2026](https://www.deloitte.com/content/dam/insights/articles/2025/us188546_tt-26/pdf/DI_Tech-trends-2026.pdf) - "Physical AI" and the move from experimentation to scaling.
 - [J.P. Morgan 2026 Emerging Technology Trends](https://www.jpmorganchase.com/content/dam/jpmorganchase/documents/technology/tech-trends-2026-report.pdf) - Physical AI, edge inference, quantum, and compute infrastructure.
